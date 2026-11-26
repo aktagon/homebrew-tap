@@ -5,19 +5,19 @@ class Wrkgrd < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/aktagon/wrkgrd/releases/download/v0.8.1/wrkgrd-v0.8.1-aarch64-apple-darwin.tar.gz"
-      sha256 "973a415c17b7194273f0a68cbc60cde89e7a1bb6e6d5d97491b3e813b6962c36"
+      url "https://github.com/aktagon/wrkgrd/releases/download/v0.9.0/wrkgrd-v0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "db048018a900c438495a390e7205b0f2fe2c39299837cfc6892353fedecfc57a"
     end
     on_intel do
-      url "https://github.com/aktagon/wrkgrd/releases/download/v0.8.1/wrkgrd-v0.8.1-x86_64-apple-darwin.tar.gz"
-      sha256 "2c7d3442274a0571d2e65293f6c022e86e560068aa04bec1c2aee159e8153391"
+      url "https://github.com/aktagon/wrkgrd/releases/download/v0.9.0/wrkgrd-v0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "a7cf547bdc2524983e51e1aa5a53f2a27e71ff22ab7a43a32e98825962185a21"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/aktagon/wrkgrd/releases/download/v0.8.1/wrkgrd-v0.8.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a53b7d71f6986d2c010fe9d03612040a909365399f2040b9aa5e9a7f99083c36"
+      url "https://github.com/aktagon/wrkgrd/releases/download/v0.9.0/wrkgrd-v0.9.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "755024b5fdf05c449f23fe9ccaef5f604b26b2d7dd7d5bc97591d0300f5266fe"
     end
   end
 
